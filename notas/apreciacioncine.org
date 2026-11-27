@@ -131,6 +131,29 @@
 - Prima la espectacularidad de las imagenes por medio de efectos especiales dejando al margen cualquier otra consideracion.
 - Relato esquematico.
 - Personajes arquetipicos.
+- La trama suele estar basada en un conjunto reducido de cliches en los que se suele incluir:
+  - Un heroe
+  - Un villano
+
+** Cine belico
+- Genero cinematografico que trata de hazañas epicas reales o ficticias en campo de batalla. Se puede subclasificar en: Guerras del siglo XX, cine epico y cine de romanos.
+- La guerra es la tematica de las historias.
+- Puede ser documental o un hecho de ficción.
+
+*** Cine Epico
+- Se mueve en un mundo heroico, donde los combates, luchas y aventuras son algo de cada dia.
+- Predominan las decoracione, suntuosas, la acción y lo narrativo.
+- Sus personajes abarcan todas las epocas historicas.
+
+*** Cine de romanos
+- Peplum
+- Genero hibrido entre drama, aventuras y epico que se identifica con facilidad por estar ambientado en la antiguedad clasica griega.
+
+** Cine de ciencia ficción
+- Narran historias en un futuro imaginario, ordinariamente caracterizado por un desarrollo tecnologico mayor.
+- Suele estar emparentado con lo fantastico.
+- Tiene un mayor realismo.
+- Presenta situaciones futuras o pasadas con elementos fantasticos.
 
 ** Estructuras del cine
 *** Clasica - Aristotelica
@@ -294,7 +317,7 @@
 
 ***** Elipsis
 - Salto en el tiempo omitido en la narracion con el fin de ahorrar los momentos muertos o sin interes, o de dosificar una informacion importante que mostraremos mas tarde.
-
+- Abreviatura en el tiempo de algo que no aparece, pero que ha ocurrido.
 
 - Don Bluth
   - Anastacia
