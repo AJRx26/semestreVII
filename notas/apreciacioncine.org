@@ -155,19 +155,93 @@
 - Tiene un mayor realismo.
 - Presenta situaciones futuras o pasadas con elementos fantasticos.
 
+** Cine de drama
+- Forma de narrar conflictos humanos.
+- Se relaciona con las emociones humanas.
+- Conflictos de relacion, personal, situacion, etc.
+- Se centra en los conflictos emocionales de o entre seres humanos.
+- Peliculas que abordan conflictos personales y sociales con un talante y una resolucion realistas.
+- Tratan cuestiones como decisivas como el amor, los celos, el desamor, la necesidad de cariño, la experiencia de paternidad o maternidad, el dolor, etc.
+- Hay un cambio significativo en el personaje principal.
+  - The Crowd.
+  - Lo que el viento se llevo.
+  - Un tranvia llamado deseo.
+  - La chica en el tren.
+  - La decision de Sophie.
+  - Gods in the monsters.
+  - Siempre a tu lado.
+  - Whiplash.
+  - La chica danesa.
+  - Siete almas.
+  - One flew over de cuckoos nest.
+  - Good Will Hunting.
+  - Todos son extraños.
+  - Como agua para chocolate.
+  - Una familia de tantas.
+  - La mujer que cantaba.
+
+** Cine de suspenso
+- Thriller
+- Aborda sucesos criminales o que entrañan amenazas de muerte, aunque estos quedan en segundo plano frente al mecanismo narrativo.
+- Se proporciona una informacion habilmente dosificada.
+- Los personajes suelen ser investigadores o falsos culpables.
+- Se ha combinado con otros generos en su evolucion dentro del cine y la literatura.
+  - Thriller policiaco
+  - Thriller psicologico
+  - Cine de espias
+
+- Cerdita
+- Gone Girl
+- Animales Nocturnos
+- Seven
+- Zodiac
+- Misery
+- Tesis
+- La piel que habito
+- Anatomia de una caida
+- As Bestas
+- La ambulancia
+
+** Cine de terror
+- La mansion del diablo de George Mellie
+- Produce emociones como miedo, temor o panico y jugar con estas emociones al someterlo a suspensos.
+  - Haxan.
+  - Psycho.
+  - La noche del demonio.
+  - La masacre de texas.
+  - Hereditary
+  - Under the shadow
+  - Poltergeist
+  - Afflicted
+  - The Hill Have Eyes
+  - The Omen
+  - The Birds
+  - Hasta el viento tiene miedo
+  - El libro de piedra
+  - Mas negro que la noche
+  - Belzebuth
+  - Alucarda
+  - Cronos
+  - La tia alejandra
+  - Apostol
+
+** Cine erotico
+- Es aquel que explicitamente muestra los genitales mientras se se realiza el acto sexual y cuyo unico proposito es el excitar al espectador.
+- Trama muy pobre de contenido.
+
 ** Estructuras del cine
 *** Clasica - Aristotelica
 - 3 actos
   - Suele dividirse en 3 tiempos, por ejemplo, una pelicula de 1 hora con 30 minutos, se divide en 30 minutos.
-  1. Acto
-     - Imagen inicial
-     - Detonante
-     - Conflicto
-  2. Acto
-     - Subtramas de personajes secundarios
-  3. Acto
-     - Climax
-     - Resolucion
+    1. Acto
+       - Imagen inicial
+       - Detonante
+       - Conflicto
+    2. Acto
+       - Subtramas de personajes secundarios
+    3. Acto
+       - Climax
+       - Resolucion
 
 *** Temporalidad filmica
 - La narracion filmica se desarrolla en un tiempo con duracion determinada: el de la historia y el de la proyeccion. El tiempo de la historia, el tiempo interno o diegetico puede clasificarse en:
@@ -247,7 +321,7 @@
 - In media res: El relato parte desde un intermedio de la historia.
 
 ***** Racconto
-- El relato comienza con la parte filan del desenlace y luego retrocede al planteamiento de la historia para proseguir de forma ordenada hasta al final.
+- El relato comienza con la parte final del desenlace y luego retrocede al planteamiento de la historia para proseguir de forma ordenada hasta al final.
 - El racconto es una retrospectiva prolongada hacia un momento largo del pasado de la narracion que se relata de forma entera, incluso aportando detalles significativos.
 
 ***** Estructura maestra de todos los caminos o contrapunto
@@ -318,6 +392,22 @@
 ***** Elipsis
 - Salto en el tiempo omitido en la narracion con el fin de ahorrar los momentos muertos o sin interes, o de dosificar una informacion importante que mostraremos mas tarde.
 - Abreviatura en el tiempo de algo que no aparece, pero que ha ocurrido.
+
+***** Flash Sidewaps
+- Son un recurso narrativo que traslada el relato a una historia alternativa que pudo haber pasado al tomar cierta decision, es decir, te muestra ambas historias.
+
+***** Realidad hipotetica
+- Narra la historia o historias que pudieron haber sucedido si un personaje, en lugar de tomar una decision hubiera tomado otra, y las consecuencias que hubiera generado.
+
+***** Realidad alternativa
+-
+- Frecuencia Mortal
+
+***** Ucronia
+- Que hubiera pasado si?
+- Eventos grandes
+- Es una reconstruccion historica que especula sobre las realidades alternativas ficticias.
+- Punto de Jonbar. Es un punto que separa la realidad historica conocida de la realidad ucronica.
 
 - Don Bluth
   - Anastacia
