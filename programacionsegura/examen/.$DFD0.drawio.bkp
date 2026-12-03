@@ -1,0 +1,387 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="TVxr7tMFpkzdt9ixzn7j">
+    <mxGraphModel dx="2225" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="r4RkA892IqohqAF_zjmw-2" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillStyle=solid;" value="Sistema de certificación academica&lt;div&gt;(SICA)&lt;/div&gt;&lt;div&gt;1.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Egresado&lt;div&gt;2.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Sistema de control escolar (SICE&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;3.0&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="-290" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Sistema de tesoreria universitaria (SITU&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;4.0&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="340" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Plataforma Nacional de Firma Electronica (PNFE)&lt;div&gt;5.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="1110" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-10" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.742;entryY=0.032;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" target="r4RkA892IqohqAF_zjmw-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="530" y="460" as="sourcePoint" />
+            <mxPoint x="580" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-11" connectable="0" parent="r4RkA892IqohqAF_zjmw-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Consulta el catalogo de tramites" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="46" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-12" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.379;entryY=1.024;entryDx=0;entryDy=0;exitX=0.341;exitY=0.051;exitDx=0;exitDy=0;entryPerimeter=0;exitPerimeter=0;" target="r4RkA892IqohqAF_zjmw-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0101" as="geometry">
+            <Array as="points" />
+            <mxPoint x="140" y="320" as="sourcePoint" />
+            <mxPoint x="327" y="425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-13" connectable="0" parent="r4RkA892IqohqAF_zjmw-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Muestra los tramites disponibles" vertex="1">
+          <mxGeometry relative="1" x="-0.3154" y="2" as="geometry">
+            <mxPoint x="-15" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-14" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.145" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="190" />
+            </Array>
+            <mxPoint x="440" y="20" as="sourcePoint" />
+            <mxPoint x="440" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-17" connectable="0" parent="r4RkA892IqohqAF_zjmw-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia una solicitud para tramitar un certificado" vertex="1">
+          <mxGeometry relative="1" x="-0.0455" y="1" as="geometry">
+            <mxPoint y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-15" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-2" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="r4RkA892IqohqAF_zjmw-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.145" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="180" />
+            </Array>
+            <mxPoint x="155" y="130" as="sourcePoint" />
+            <mxPoint x="155" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-18" connectable="0" parent="r4RkA892IqohqAF_zjmw-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia el certificado digital firmado" vertex="1">
+          <mxGeometry relative="1" x="-0.0228" y="2" as="geometry">
+            <mxPoint y="-52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="r4RkA892IqohqAF_zjmw-6" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="342.1774363450136" y="383.4234062058267" as="sourcePoint" />
+            <mxPoint x="-87.10912703473969" y="536.1091270347399" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-21" connectable="0" parent="r4RkA892IqohqAF_zjmw-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Consulta el historial academico y el estatus de creditos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="-102" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-22" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="110" />
+            </Array>
+            <mxPoint x="-40" y="110" as="sourcePoint" />
+            <mxPoint x="850" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-23" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.99;exitY=0.32;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0005" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-190" y="404.31999999999994" as="sourcePoint" />
+            <mxPoint x="348.8591270347397" y="403.8908729652601" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-24" connectable="0" parent="r4RkA892IqohqAF_zjmw-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia el historial academico y el estatus de creditos aprobados." vertex="1">
+          <mxGeometry relative="1" x="-0.3165" y="2" as="geometry">
+            <mxPoint x="60" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-30" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-140" y="592.5" as="sourcePoint" />
+            <mxPoint x="-140" y="257.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-31" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="r4RkA892IqohqAF_zjmw-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="658.1774363450136" y="630" as="sourcePoint" />
+            <mxPoint x="120" y="632.5765937941733" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-32" connectable="0" parent="r4RkA892IqohqAF_zjmw-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Consulta el estado de cuenta y la validación de pagos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="-47" y="71" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-33" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.651;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0005" as="geometry">
+            <Array as="points" />
+            <mxPoint x="550" y="710" as="sourcePoint" />
+            <mxPoint x="410" y="421.98" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-34" connectable="0" parent="r4RkA892IqohqAF_zjmw-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia el estado de cuenta y validación de pago de derechos" vertex="1">
+          <mxGeometry relative="1" x="-0.3165" y="2" as="geometry">
+            <mxPoint x="61" y="-75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-35" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="700" y="680" as="sourcePoint" />
+            <mxPoint x="190" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-36" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.005;entryY=0.445;entryDx=0;entryDy=0;exitX=0.84;exitY=0.924;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" target="r4RkA892IqohqAF_zjmw-8" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="770" y="380" as="sourcePoint" />
+            <mxPoint x="770" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-37" connectable="0" parent="r4RkA892IqohqAF_zjmw-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia historial academico, estatus de creditos aprobados, validación de cuenta y validación de pago de derechos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="89" y="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-38" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.955;entryY=0.765;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.017;exitY=0.288;exitDx=0;exitDy=0;exitPerimeter=0;" target="r4RkA892IqohqAF_zjmw-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1060.35" y="320" as="sourcePoint" />
+            <mxPoint x="450.00350833187224" y="388.83607048888666" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-39" connectable="0" parent="r4RkA892IqohqAF_zjmw-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia la cadena original y sello digital" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="-50" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-40" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1080" y="270" as="sourcePoint" />
+            <mxPoint x="1080" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-114" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Egresado&lt;div&gt;2.0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-115" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Sistema de control escolar (SICE&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;1.2&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="-280" y="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-116" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Sistema de tesoreria universitaria (SITU&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;div&gt;1.3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="80" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-117" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Plataforma Nacional de Firma Electronica (PNFE)&lt;div&gt;1.4&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="1030" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-118" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-114" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.742;entryY=0.032;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="540" y="1310" as="sourcePoint" />
+            <mxPoint x="431.6199999999999" y="1163.52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-119" connectable="0" parent="r4RkA892IqohqAF_zjmw-118" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Consulta el catalogo de tramites" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="46" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-120" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.379;entryY=1.024;entryDx=0;entryDy=0;exitX=0.341;exitY=0.051;exitDx=0;exitDy=0;entryPerimeter=0;exitPerimeter=0;" target="r4RkA892IqohqAF_zjmw-114" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0101" as="geometry">
+            <Array as="points" />
+            <mxPoint x="387.5100000000002" y="1165.61" as="sourcePoint" />
+            <mxPoint x="337" y="1275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-121" connectable="0" parent="r4RkA892IqohqAF_zjmw-120" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Muestra los tramites disponibles, los requisitos y los costos" vertex="1">
+          <mxGeometry relative="1" x="-0.3154" y="2" as="geometry">
+            <mxPoint x="-15" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-122" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="r4RkA892IqohqAF_zjmw-148" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.145" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="1030" />
+            </Array>
+            <mxPoint x="450" y="870" as="sourcePoint" />
+            <mxPoint x="450" y="1195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-123" connectable="0" parent="r4RkA892IqohqAF_zjmw-122" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia una solicitud para tramitar un certificado junto a su matricula, carrera y tipo de documento" vertex="1">
+          <mxGeometry relative="1" x="-0.0455" y="1" as="geometry">
+            <mxPoint y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-124" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="r4RkA892IqohqAF_zjmw-114" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.145" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="1030" />
+            </Array>
+            <mxPoint x="350" y="1215" as="sourcePoint" />
+            <mxPoint x="165" y="1305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-125" connectable="0" parent="r4RkA892IqohqAF_zjmw-124" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia el certificado digital firmado" vertex="1">
+          <mxGeometry relative="1" x="-0.0228" y="2" as="geometry">
+            <mxPoint y="-52" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-126" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="r4RkA892IqohqAF_zjmw-115" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="352.1774363450136" y="1233.4234062058267" as="sourcePoint" />
+            <mxPoint x="-77.10912703473969" y="1386.1091270347397" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-127" connectable="0" parent="r4RkA892IqohqAF_zjmw-126" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Pide el historial academico y el estatus de creditos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="-102" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-128" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="960" />
+            </Array>
+            <mxPoint x="-30" y="960" as="sourcePoint" />
+            <mxPoint x="860" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-129" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-115" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.99;exitY=0.32;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0005" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-180" y="1254.3199999999997" as="sourcePoint" />
+            <mxPoint x="358.8591270347397" y="1253.8908729652603" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-130" connectable="0" parent="r4RkA892IqohqAF_zjmw-129" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia que el estatus academico es valido" vertex="1">
+          <mxGeometry relative="1" x="-0.3165" y="2" as="geometry">
+            <mxPoint x="60" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-131" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-115" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.391;entryY=0.994;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1439" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="1380" />
+            </Array>
+            <mxPoint x="-200" y="1360" as="sourcePoint" />
+            <mxPoint x="393.0100000000002" y="1269.3400000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-132" connectable="0" parent="r4RkA892IqohqAF_zjmw-131" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia un aviso que no cumple el 100% de los creditos" vertex="1">
+          <mxGeometry relative="1" x="-0.0468" y="1" as="geometry">
+            <mxPoint x="-37" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-133" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.013;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" target="r4RkA892IqohqAF_zjmw-114" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.145" as="geometry">
+            <Array as="points">
+              <mxPoint x="-250" y="1010" />
+            </Array>
+            <mxPoint x="351.42999999999984" y="1226" as="sourcePoint" />
+            <mxPoint x="150" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-134" connectable="0" parent="r4RkA892IqohqAF_zjmw-133" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="&lt;span style=&quot;font-size: 13px;&quot;&gt;Envia un aviso que no se pudo realizar el tramite&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0228" y="2" as="geometry">
+            <mxPoint x="30" y="38" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-135" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-130" y="1442.5" as="sourcePoint" />
+            <mxPoint x="-130" y="1107.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-136" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="r4RkA892IqohqAF_zjmw-116" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="405" y="1270" as="sourcePoint" />
+            <mxPoint x="130" y="1482.5765937941733" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-137" connectable="0" parent="r4RkA892IqohqAF_zjmw-136" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Pide el estado de cuenta y la validación de pagos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="-143" y="83" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-138" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-116" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.651;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0005" as="geometry">
+            <Array as="points" />
+            <mxPoint x="560" y="1560" as="sourcePoint" />
+            <mxPoint x="420" y="1271.98" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-139" connectable="0" parent="r4RkA892IqohqAF_zjmw-138" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia el estado de cuenta y validación de pago de derechos" vertex="1">
+          <mxGeometry relative="1" x="-0.3165" y="2" as="geometry">
+            <mxPoint x="61" y="-75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-140" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="1550" as="sourcePoint" />
+            <mxPoint x="-30" y="1550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-141" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.005;entryY=0.445;entryDx=0;entryDy=0;exitX=0.84;exitY=0.924;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" target="r4RkA892IqohqAF_zjmw-117" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="442.4000000000001" y="1261.6399999999999" as="sourcePoint" />
+            <mxPoint x="780" y="1520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-142" connectable="0" parent="r4RkA892IqohqAF_zjmw-141" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia historial academico, estatus de creditos aprobados, validación de cuenta y validación de pago de derechos" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="139" y="66" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-143" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-117" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.955;entryY=0.765;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.017;exitY=0.288;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0184" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1070.35" y="1170" as="sourcePoint" />
+            <mxPoint x="455.0500000000002" y="1244.15" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-144" connectable="0" parent="r4RkA892IqohqAF_zjmw-143" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia la cadena original y sello digital" vertex="1">
+          <mxGeometry relative="1" x="-0.2937" y="2" as="geometry">
+            <mxPoint x="23" y="-49" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-145" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1080" y="1300" as="sourcePoint" />
+            <mxPoint x="950" y="1650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-146" edge="1" parent="1" source="r4RkA892IqohqAF_zjmw-116" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.709;entryY=0.941;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1448" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="1530" />
+            </Array>
+            <mxPoint x="462.0100000000002" y="1605.4899999999998" as="sourcePoint" />
+            <mxPoint x="430" y="1264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-147" connectable="0" parent="r4RkA892IqohqAF_zjmw-146" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=12;" value="Envia un aviso de adeudo" vertex="1">
+          <mxGeometry relative="1" x="-0.0467" y="1" as="geometry">
+            <mxPoint x="15" y="-3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-148" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Sistema de Certificación Academica (SICA)&lt;div&gt;1.1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="350" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="r4RkA892IqohqAF_zjmw-149" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" value="Certificados Emitidos&lt;div&gt;1.5&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="900" y="1100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
